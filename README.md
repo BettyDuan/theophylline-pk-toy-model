@@ -13,6 +13,16 @@ A one-compartment ODE model fitted to concentration data from **12 subjects**, w
 | What drives exposure? | **Clearance controls AUC** (Sobol S1 ≈ 1.0). Absorption rate mainly controls peak timing; volume mainly controls peak height over the studied ranges. |
 | Can a fixed regimen keep everyone in range? | Among ten tested regimens, **300 mg every 8 h** gives the highest average-concentration coverage: **80%** in the chosen 10–20 mg/L window, but only **32%** remain in range throughout the interval. |
 
+### Figure 1. Individual model fits
+
+![Model fits for all 12 subjects](figures/fig1_individual_fits.png)
+
+### Figure 2. Parameter sensitivity
+
+![Local and global sensitivity analysis](figures/fig2_sensitivity.png)
+
+### Figure 3. Dosing simulation
+
 ![Repeated-dose simulation and target attainment](figures/fig3_dosing_simulation.png)
 
 ## Methods
@@ -20,8 +30,6 @@ A one-compartment ODE model fitted to concentration data from **12 subjects**, w
 - Oral data identify apparent clearance and volume (**CL/F, V/F**).
 - Fit absorption rate, elimination rate, and volume per subject using SciPy ODE integration and least squares; check against the analytical solution and non-compartmental summaries.
 - Assess local (±10%) and global Sobol sensitivity; simulate repeated doses by superposition in a correlated log-normal virtual population.
-
-**More figures:** [Individual fits](figures/fig1_individual_fits.png) · [Sensitivity analysis](figures/fig2_sensitivity.png)
 
 ## Run
 
