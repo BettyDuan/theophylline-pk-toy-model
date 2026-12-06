@@ -1,6 +1,6 @@
 # Theophylline pharmacokinetic model
 
-A one-compartment ODE model fitted to concentration data from **12 subjects**, with sensitivity analysis and repeated-dose simulations in **1,000 virtual subjects**.
+A one-compartment ODE model fitted to concentration data from **12 subjects**, with sensitivity analysis and repeated-dose simulations in **1000 virtual subjects**.
 
 **[View the notebook](notebooks/theophylline_pk.ipynb)**
 
