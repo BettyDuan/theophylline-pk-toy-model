@@ -4,6 +4,16 @@ A one-compartment ODE model fitted to concentration data from **12 subjects**, w
 
 **[View the notebook](notebooks/theophylline_pk.ipynb)**
 
+## Model
+
+$$
+\frac{dA_{\mathrm{gut}}}{dt}=-k_a A_{\mathrm{gut}},
+\qquad
+\frac{dC}{dt}=\frac{k_a A_{\mathrm{gut}}}{V}-k_e C.
+$$
+
+For a single oral dose $D$, $A_{\mathrm{gut}}(0)=D$ and $C(0)=0$. Here $A_{\mathrm{gut}}$ is the amount awaiting absorption, $C$ is plasma concentration, $k_a$ and $k_e$ are absorption and elimination rate constants, and $V$ denotes apparent volume ($V/F$). Apparent clearance is $CL/F=k_eV$.
+
 ## Key findings
 
 | Question | Result |
