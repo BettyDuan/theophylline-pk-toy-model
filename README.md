@@ -37,9 +37,9 @@ For a single oral dose $D$, $A_{\mathrm{gut}}(0)=D$ and $C(0)=0$. Here $A_{\math
 
 ## Methods
 
-- Oral data identify apparent clearance and volume (**CL/F, V/F**).
 - Fit absorption rate, elimination rate, and volume per subject using SciPy ODE integration and least squares; check against the analytical solution and non-compartmental summaries.
-- Assess local (±10%) and global Sobol sensitivity; simulate repeated doses by superposition in a correlated log-normal virtual population.
+- Assess local (±10%) and global sensitivity.
+- Simulate repeated doses by superposition in a virtual population.
 
 ## Run
 
