@@ -75,13 +75,6 @@ python notebooks/build_notebook.py   # builds and executes the .ipynb, writes fi
 The notebook source is `notebooks/theophylline_pk.py` (percent-cell format), which keeps diffs
 readable. `build_notebook.py` turns it into the executed `.ipynb`. Model code is in `src/pk.py`.
 
-## Limitations and next steps
-
-* 12 patients with a narrow weight range (55–86 kg), and no smoking or co-medication data.
-* Variability is estimated two-stage (fit each patient, then summarize). A nonlinear
-  mixed-effects model would separate true variability from estimation noise.
-* A lag time or a two-compartment model would capture the sharp absorption peak better.
-
 ## Data
 
 `Theoph` from the R `datasets` package (Boeckmann, Sheiner & Beal, NONMEM Users Guide),
